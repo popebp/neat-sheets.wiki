@@ -1,0 +1,11 @@
+## Framework
+- C#, Xamarin Forms, & .NET
+  - Cons
+    - Mono.NET on non-Windows
+- Java and JavaFX (& Multi-OS Engine)
+  - Cons
+    - Need to install JRE?
+    - iOS Support?
+- JS, Electron
+  - Cons
+    - Memory hungry
