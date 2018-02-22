@@ -7,7 +7,7 @@ Entry
 * Memo : VARCHAR
 * Outflow : FLOAT ??
 * Inflow : FLOAT ??
-* Cleared : BOOLEAN
+* Cleared : ENUM ( Uncleared, Cleared, Reconciled )
 * Last Modified : DATETIME
 
 Account
