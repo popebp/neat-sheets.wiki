@@ -31,6 +31,13 @@ Payee
 Category
 * Category Id
 * Category
+* Parent Category Id (NULL for parents, set for children)
+
+Monthly Budget
+* Category Id
+* Date (the Month/Year)
+* Budgeted Amount
+* Notes
 
 Transaction Log
 * Action : ENUM (ADD, MODIFY, DELETE)
