@@ -1,0 +1,1 @@
+The results of analysis of the files that YNAB creates will be tracked here. This should be sufficient to help us understand what needs to be done so that we can have a user point Neat Sheets at a YNAB4 instance and import the data.
