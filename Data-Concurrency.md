@@ -1,0 +1,1 @@
+Neat Sheets permits multiple simultaneous users. The issue with that is we need to be able to merge together all commit actions from all sources such that data is never corrupted. This requires further investigation.
