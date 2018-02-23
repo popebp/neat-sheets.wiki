@@ -1,5 +1,5 @@
 # Summary
-[Jack Turnbull](https://github.com/jackturnbull) has done a bunch of RE work on the YNAB file format (which saves me from needing to do a bunch of work). The original posts can be found [here](https://jack.codes/projects/2016/09/13/reversing-the-ynab-file-format-part-1/) and this wiki page will filter the data down into a single page for understanding.
+[Jack Turnbull](https://github.com/jackturnbull) has done a bunch of RE work on the YNAB file format (which saves me from needing to do a bunch of work). The original post can be found [here](https://jack.codes/projects/2016/09/13/reversing-the-ynab-file-format-part-1/) and this wiki page will filter the data down into a single page for understanding.
 
 ## The Various Files
 * `.ynabSettings.yroot`
