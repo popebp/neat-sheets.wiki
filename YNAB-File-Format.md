@@ -3,7 +3,7 @@
 
 ## The Various Files
 * `.ynabSettings.yroot`
-  - // Needs investigation
+  - // Probably defines base details for YNAB to understand where to find everything.
 * `<BudgetName>~<??>.ynab4`
   - Budget Directory
 * `Budget.ymeta`
