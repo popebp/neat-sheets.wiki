@@ -1,5 +1,5 @@
 # Summary
-[Jack Turnbull](https://github.com/jackturnbull) has done a bunch of RE work on the YNAB file format (which saves me from needing to do a bunch of work). The original post can be found [here](https://jack.codes/projects/2016/09/13/reversing-the-ynab-file-format-part-1/) and this wiki page will filter the data down into a single page for understanding.
+[Jack Turnbull](https://github.com/jackturnbull) has done a bunch of RE work on the YNAB file format already, but I am not using it. The RE methodology used is very different from my own. The file formats are basically all JSON, but I want to be able to allow a user to point to their existing YNAB directory and import all of their content magically into Neat Sheets.
 
 ## The Various Files
 * `.ynabSettings.yroot`
@@ -60,9 +60,22 @@
 
 ## yfull
 - `masterCategories`
+  - Array of Objects (referred to as `masterCategory`)
 - `payees`
+  - Array of Objects (referred to as `payee`)
 - `monthlyBudgets`
+  - Array of Objects (referred to as `monthlyBudget`)
 - `fileMetaData`
+  - Object
+    - `entityType`
+      - String
+      - Defines the type of entity
+    - `budgetDataVersion`
+      - String
+      - YFull (??) file format version number
+    - `currentKnowledge`
+      - String
+      - CSV format defining the known data entries for each version.
 - `transactions`
 - `scheduledTransactions`
 - `accountMappings`
