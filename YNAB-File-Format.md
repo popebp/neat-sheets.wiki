@@ -68,7 +68,7 @@
 - `fileMetaData`
   - Object
     - `entityType`
-      - String
+      - String [`fileMetaData`]
       - Defines the type of entity
     - `budgetDataVersion`
       - String
@@ -77,10 +77,104 @@
       - String
       - CSV format defining the known data entries for each version.
 - `transactions`
+  - Array of Objects (referred to as `transaction`)
 - `scheduledTransactions`
+  - Array of Objects (referred to as `scheduledTransaction`)
 - `accountMappings`
+  - Array of Objects (referred to as `accountMapping`)
+    - `entityType`
+      - String [`accountMapping`]
+    - `skipImport`
+      - Boolean
+      - ??
+    - `hash`
+      - String
+      - Base64 encoded hash result (likely SHA256, given the decoded length is 256-bits)
+    - `fid`
+      - String
+      - ??
+    - `dateSequence`
+      - ?? (mine was `null`)
+      - ??
+    - `shortenedAccountId`
+      - String
+      - ?? (other than what the name says, it's `-S90` in mine...)
+    - `shouldFlipPayeesMemos`
+      - Boolean
+      - ??
+    - `salt`
+      - String
+      - Looks like a 256-bit salt for the hash I suspect.
+    - `targetYNABAccountId`
+      - String
+      - GUID for the account that it updates.
+    - `shouldImportMemos`
+      - Boolean
+      - ??
+    - `entityVersion`
+      - String
+      - [DEVICE]-[LASTENTRYID] format. I am guessing this might be the version state on the device when imported. I am going to guess this whole object is related to data import from CSV/QBF/etc for reconciling.
+    - `entityId`
+      - String
+      - A GUID for referring to this entity
 - `budgetMetaData`
+  - Object
+    - `entityType`
+      - String [`budgetMetaData`]
+    - `strictBudget`
+      - String
+      - Boolean value of whether this budget is strict or not.
+    - `currencyISOSymbol`
+      - ?? (this is `null` in my file, but I am guessing it defines the Symbol for non-USD currencies)
+    - `entityVersion`
+      - String
+      - [DEVICE]-[LASTENTRYID] format. Mine is just `A-0`, so I am not sure of the point of this.
+    - `currencyLocale`
+      - String
+      - The locale for the currency (mine is `en_US`). Looks like `en_GB` for Pound Sterling.
+    - `budgetType`
+      - String
+      - Setting between "Personal/Family" and "Small Business", which I suspect is `Personal` and `Business` respectively. 
+    - `dateLocale`
+      - String
+      - Date format, mine is `en_US`, others are `en_GB`
+    - `entityId`
+      - String
+      - All examples I have seen (a whole 2) this is just `A2`.
 - `accounts`
+  - Array of Objects
+    - `entityType`
+      - String [`account`]
+    - `lastReconciledDate`
+      - String
+      - Date of the last time the account was reconciled
+    - `lastEnteredCheckNumber`
+      - Number
+      - `-1` for never entered, otherwise the number
+    - `lastReconciledBalance`
+      - Number
+      - Balance when last reconciled. This makes it a source of truth (instead of needing to calculate backwards)
+    - `accountType`
+      - String
+      - "Cash", "Savings", "Checking", etc Defines the account type. I suspect special sauce is added depending on the type. Will need to enumerate the options.
+    - `hidden`
+      - Boolean
+      - Whether or not the account is hidden in the UI
+    - `sortableIndex`
+      - Number
+      - ??, maybe a UX thing
+    - `onBudget`
+      - Boolean
+      - Whether or not this account affects the budget and requires Category when transactions are placed against it.
+    - `accountName`
+      - String
+      - Displayed name for the account
+    - `entityVersion`
+      - String
+      - [DEVICE]-[LASTENTRYID] format. Looks like it might be the update state.
+    - `entityId`
+      - String
+      - Unique GUID for representing the entity.
 
 ## ydevice
 - `deviceGUID`
