@@ -9,7 +9,7 @@
 * `Budget.ymeta`
   - JSON File
 * `Backup_<Year>-<Month>-<Day>T<Hour>-<Min>-<Sec>_<DeviceShort>_<DeviceGUID>.y4backup`
-  - Zip container that contains .ydiff and .ybsettings files. Additional details provided below.
+  - Zip container that contains .ydiff and .ybsettings files. Additional details provided below. I'm guessing the time is in Zulu/GMT, otherwise it isn't the backup time.
 * `data<Id>~<??>`
   - Directory containing Device GUID directories and a `device` metadata directory.
 * Device GUID Directories
