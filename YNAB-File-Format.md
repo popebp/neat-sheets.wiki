@@ -61,6 +61,50 @@
 ## yfull
 - `masterCategories`
   - Array of Objects (referred to as `masterCategory`)
+    - `entityType`
+      - String [`masterCategory`]
+      - Defines the type of entity
+    - `expanded`
+      - Boolean
+    - `name`
+      - String
+      - Category Name
+    - `type`
+      - String
+      - Type of Category, Looks to be "OUTFLOW" for all of mine
+    - `deleteable`
+      - Boolean
+      - Whether the category can be deleted or not (False means this is Required for the App to function)
+    - `subCategories`
+      - Array of Objects (referred to as `category`)
+        - `entityType`
+          - String [`category`]
+        - `note`
+          - String, Optional
+        - `name`
+          - String
+          - When the Master Category is `__Hidden__`, the name has a special format.
+        - `cachedBalance`
+          - Number
+        - `masterCategoryId`
+          - String
+        - `isTombstone`
+          - Boolean
+          - Deleted?
+        - `entityVersion`
+          - String
+        - `isResolvedConflict`
+          - Boolean
+        - `entityId`
+          - String
+        - `sortableIndex`
+          - Number
+      - `entityVersion`
+        - String
+      - `entityId`
+        - String
+      - `sortableIndex`
+        - Number
 - `payees`
   - Array of Objects (referred to as `payee`)
 - `monthlyBudgets`
